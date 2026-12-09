@@ -47,8 +47,7 @@ module "container_iam_policy" {
   region = var.region
   tenancy_ocid = var.tenancy_ocid
   statements     = [
-    "Allow dynamic-group id ${module.container_dynamic_group.id} to read repos in compartment id ${var.compartment_ocid}",
-    "ALLOW dynamic-group id ${module.container_dynamic_group.id} to manage all-resources in compartment id ${var.compartment_ocid}"
+    "Allow dynamic-group id ${module.container_dynamic_group.id} to read repos in compartment id ${var.compartment_ocid}"
   ]
 }
 
